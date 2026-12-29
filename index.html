@@ -1,0 +1,30 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Pax HSK</title>
+<meta name="claude:search" content="Web app học từ vựng HSK 3.0 cấp 1 đến 3: từ mới mỗi ngày, trắc nghiệm, ôn lặp lại, luyện viết chữ Hán, nghe hội thoại. Chinese HSK flashcard and writing app.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Pax HSK">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:light;--bg:#f4fbff;--card:#fff;--ink:#35405c;--mute:#7b849e;--pink:#ff7fa5;--line:#e3eefb}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-rounded,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(120deg,#ffd9e6,#d6efff);padding:calc(env(safe-area-inset-top,0px) + 18px) 18px 14px;border-radius:0 0 28px 28px;text-align:center}
+header b{font-size:1.4rem}small{display:block}.m{color:var(--mute);font-size:.85rem}
+main{max-width:30rem;margin:auto;padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 96px)}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;background:#fff;box-shadow:0 -4px 16px #7aa7d622;padding:8px 4px calc(env(safe-area-inset-bottom,0px) + 6px)}
+nav button{flex:1;margin:0;border:0;font-size:.78rem;padding:6px 0}
+.c{background:var(--card);border-radius:24px;padding:18px;margin:14px 0;box-shadow:0 6px 20px #7aa7d61f;text-align:center}
+.emo{font-size:2.4rem}.zh{font-family:"PingFang SC","Noto Sans SC",sans-serif;font-weight:300}.big{font-size:3.4rem;line-height:1.3}.py{color:var(--pink)}
+.tip{background:#fff8e6;border-radius:14px;padding:8px;margin:10px 0}.ex{background:#f0f8ff;border-radius:16px;padding:10px;margin:8px 0;font-size:1.05rem}
+button,.btn{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;margin:4px;text-decoration:none;display:inline-block}
+.p{background:var(--pink);border-color:var(--pink);color:#fff}.o{display:block;width:100%;margin:8px 0;box-sizing:border-box;border-radius:18px}
+.ok{background:#d8f6e5;border-color:#6fcf97}.no{background:#ffe3e3;border-color:#ff8a8a}
+select,textarea{font:inherit;color:var(--ink);width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:14px;padding:8px;background:#fff;margin-bottom:8px}
+.bar{text-align:center}.line{background:#f0f8ff;border-radius:18px;padding:10px 14px;margin:8px 24px 8px 0;text-align:left}.line.r{background:#fff0f5;margin:8px 0 8px 24px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}.chip{margin:0;border-radius:16px;font-size:1.35rem;padding:10px 2px}
+.info{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);z-index:6;box-shadow:0 8px 40px #35405c55}
+#pad{width:260px;height:260px;margin:auto;border:2px dashed var(--pink);border-radius:20px;touch-action:none}
+[hidden]{display:none!important}
+</style></head><body>
+<header><b>🐼 Pax HSK</b><small id="stat"></small></header><main id="v"></main>
+<nav><button data-v="home">📖 Bài học</button><button data-v="quiz">✏️ Ôn tập</button><button data-v="talk">🎧 Hội thoại</button><button data-v="more">📚 Kho từ</button></nav>
+<script src="hanzi-writer.min.js"></script><script src="data.js"></script><script src="strokes.js"></script><script src="app.js"></script>
+</body></html>
