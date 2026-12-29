@@ -20,11 +20,13 @@ button,.btn{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var
 select,textarea{font:inherit;color:var(--ink);width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:14px;padding:8px;background:#fff;margin-bottom:8px}
 .bar{text-align:center}.line{background:#f0f8ff;border-radius:18px;padding:10px 14px;margin:8px 24px 8px 0;text-align:left}.line.r{background:#fff0f5;margin:8px 0 8px 24px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}.chip{margin:0;border-radius:16px;font-size:1.35rem;padding:10px 2px}
-.info{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);z-index:6;box-shadow:0 8px 40px #35405c55}
+.info{max-height:65vh;overflow:auto;position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);z-index:6;box-shadow:0 8px 40px #35405c55}
 #pad{width:260px;height:260px;margin:auto;border:2px dashed var(--pink);border-radius:20px;touch-action:none}
 [hidden]{display:none!important}
+#tg button{font-size:.85rem;padding:5px 12px;margin:6px 3px 0}
+.no-px .px,.no-tx .tx,.no-vx .vx{display:none!important}
 </style></head><body>
-<header><b>🐼 Pax HSK</b><small id="stat"></small></header><main id="v"></main>
-<nav><button data-v="home">📖 Bài học</button><button data-v="quiz">✏️ Ôn tập</button><button data-v="talk">🎧 Hội thoại</button><button data-v="more">📚 Kho từ</button></nav>
+<header><b>🐼 Pax HSK</b><small id="stat"></small><div id="tg"></div></header><main id="v"></main>
+<nav><button data-v="home">📖 Bài học</button><button data-v="quiz">✏️ Ôn tập</button><button data-v="talk">🎧 Câu theo bài</button><button data-v="more">📚 Kho từ</button></nav>
 <script src="hanzi-writer.min.js"></script><script src="data.js"></script><script src="strokes.js"></script><script src="app.js"></script>
 </body></html>
