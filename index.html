@@ -4,30 +4,45 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Pax HSK">
 <link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
 <style>
-:root{color-scheme:light;--bg:#f4fbff;--card:#fff;--ink:#35405c;--mute:#7b849e;--pink:#ff7fa5;--line:#e3eefb}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-rounded,system-ui,sans-serif}
-header{position:sticky;top:0;z-index:5;background:linear-gradient(120deg,#ffd9e6,#d6efff);padding:calc(env(safe-area-inset-top,0px) + 18px) 18px 14px;border-radius:0 0 28px 28px;text-align:center}
-header b{font-size:1.4rem}small{display:block}.m{color:var(--mute);font-size:.85rem}
-main{max-width:30rem;margin:auto;padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 96px)}
-nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;background:#fff;box-shadow:0 -4px 16px #7aa7d622;padding:8px 4px calc(env(safe-area-inset-bottom,0px) + 6px)}
-nav button{flex:1;margin:0;border:0;font-size:.78rem;padding:6px 0}
-.c{background:var(--card);border-radius:24px;padding:18px;margin:14px 0;box-shadow:0 6px 20px #7aa7d61f;text-align:center}
-.emo{font-size:2.4rem}.zh{font-family:"PingFang SC","Noto Sans SC",sans-serif;font-weight:300}.big{font-size:3.4rem;line-height:1.3}.py{color:var(--pink)}
-.tip{background:#fff8e6;border-radius:14px;padding:8px;margin:10px 0}.ex{background:#f0f8ff;border-radius:16px;padding:10px;margin:8px 0;font-size:1.05rem}
-button,.btn{font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;margin:4px;text-decoration:none;display:inline-block}
-.p{background:var(--pink);border-color:var(--pink);color:#fff}.o{display:block;width:100%;margin:8px 0;box-sizing:border-box;border-radius:18px}
-.ok{background:#d8f6e5;border-color:#6fcf97}.no{background:#ffe3e3;border-color:#ff8a8a}
-select,textarea{font:inherit;color:var(--ink);width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:14px;padding:8px;background:#fff;margin-bottom:8px}
-.bar{text-align:center}.line{background:#f0f8ff;border-radius:18px;padding:10px 14px;margin:8px 24px 8px 0;text-align:left}.line.r{background:#fff0f5;margin:8px 0 8px 24px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}.chip{margin:0;border-radius:16px;font-size:1.35rem;padding:10px 2px}
-.info{max-height:65vh;overflow:auto;position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 76px);z-index:6;box-shadow:0 8px 40px #35405c55}
-#pad{width:260px;height:260px;margin:auto;border:2px dashed var(--pink);border-radius:20px;touch-action:none}
-[hidden]{display:none!important}
-#tg button{font-size:.85rem;padding:5px 12px;margin:6px 3px 0}
-.no-px .px,.no-tx .tx,.no-vx .vx{display:none!important}
-.big2{font-size:1.5rem}.pw{display:block;height:2px;background:#e8eef7;border-radius:3px;margin:4px 8px 0;overflow:hidden}.pw i{display:block;height:100%}
+:root{color-scheme:light;--bg:#fff3f7;--card:#fff;--ink:#4a2f3b;--mute:#a07e8c;--acc:#d9548a;--line:#f8d9e5}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#ffe1ec;border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 10px;text-align:center}
+header b{font-size:1.15rem}small{display:block}.m{color:var(--mute);font-size:.82rem}
+main{max-width:30rem;margin:auto;padding:10px 12px calc(env(safe-area-inset-bottom,0px) + 90px)}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;background:#fff;border-top:1px solid var(--line);padding:4px 4px calc(env(safe-area-inset-bottom,0px) + 4px)}
+nav button{flex:1;margin:0;border:0;background:none;font-size:.72rem;color:var(--mute);padding:6px 0}nav button.on{color:var(--acc);font-weight:600}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;display:block;margin:auto}nav svg{margin-bottom:2px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;text-align:center}
+.zh{font-family:"PingFang SC","Noto Sans SC",sans-serif;font-weight:300}.big{font-size:3rem}.big2{font-size:1.4rem}.st{font-size:1.05rem}.py{color:var(--acc)}
+.list{background:#fff;border:1px solid var(--line);border-radius:14px}.word{border-bottom:1px solid var(--line)}.word:last-child{border:0}
+.wh{display:flex;align-items:center;gap:8px;padding:7px 10px;cursor:pointer}.hz{font-size:1.6rem}.wh .hz{min-width:3.4em;font-size:1.45rem}.mid{flex:1;min-width:0;font-size:.85rem;line-height:1.35}
+.more{padding:0 12px 10px;background:#fbfcfe}.tip{margin:6px 0}
+button,.btn{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:3px;text-decoration:none;display:inline-block}
+.ic{padding:7px;margin:0;width:36px;height:36px;color:var(--acc);flex:none}.ic.lg{width:56px;height:56px}
+.small{font-size:.8rem;padding:4px 10px;margin:0 0 6px}
+.p{background:var(--acc);border-color:var(--acc);color:#fff}.o{display:block;width:100%;margin:6px 0;box-sizing:border-box}
+.ok{background:#e3f6ec;border-color:#4cc38a}.no{background:#fdeaea;border-color:#ff6b6b}.good{color:#1f9d63}.bad{color:#d94848}
+.ex,.ans{margin:8px 0}.ex{background:var(--bg);border-radius:10px;padding:8px}
+select,textarea{font:inherit;color:var(--ink);width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:8px;background:#fff;margin-bottom:8px}
+.line{background:var(--bg);border-radius:10px;padding:8px 12px;margin:6px 20px 6px 0;text-align:left}.line.r{background:#ffe8f0;margin:6px 0 6px 20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:4px 0 12px}.chip{margin:0;font-size:1.25rem;padding:8px 2px}
+.info{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 68px);z-index:6;max-height:65vh;overflow:auto;box-shadow:0 8px 32px #1f243033}
+#pad{width:260px;height:260px;margin:auto;border:1px dashed var(--acc);border-radius:14px;touch-action:none}
+.pw{display:block;height:2px;background:var(--line);margin:4px 6px 0;overflow:hidden}.pw i{display:block;height:100%}
+#tg button{font-size:.78rem;padding:3px 10px;margin:6px 3px 0;color:var(--mute)}#tg button.p{background:#ffe8f0;color:var(--acc);border-color:#ffe8f0}
+.word{display:grid;grid-template-columns:36% 1fr;gap:0 10px;padding:10px}.col{min-width:0}.col .ic{margin-top:4px;width:30px;height:30px;padding:5px}
+.wh{display:flex}.word .hz{font-size:1.7rem;line-height:1.3}.sent .st{font-size:.95rem;color:var(--mute)}.sent small{color:var(--mute);opacity:.85;font-size:.75rem}.word .py,.word .vx{font-size:.85rem}
+.word .tip{grid-column:1/-1;font-size:.75rem;color:var(--mute);background:var(--bg);border-radius:8px;padding:4px 8px;margin:6px 0 0}
+#lesson{margin:8px 0 0;max-width:30rem}
+.word{position:relative;padding-right:48px}.acts{position:absolute;top:8px;right:8px;display:flex;flex-direction:column;gap:6px}.acts .ic{margin:0;width:32px;height:32px;padding:6px}
+.info .tip{background:var(--bg);border-radius:8px;padding:6px 8px;margin:8px 0}
+.no-px .px,.no-tx .tx,.no-vx .vx{visibility:hidden}[hidden]{display:none!important}
+.word{row-gap:2px;align-items:start}.word>.col{display:contents}
+.word>.col>*{grid-column:1;min-width:0;margin:0}.word>.sent>*{grid-column:2}
+.word>.col>:nth-child(1){grid-row:1;align-self:end}.word>.col>:nth-child(2){grid-row:2}.word>.col>:nth-child(3){grid-row:3}
+.word>.col .py,.word>.col .px,.word>.col .vx{font-size:.74rem;line-height:1.45;opacity:1}
 </style></head><body>
-<header><b>🐼 Pax HSK</b><small id="stat"></small><div id="tg"></div></header><main id="v"></main>
-<nav><button data-v="home">📖 Bài học</button><button data-v="quiz">✏️ Ôn tập</button><button data-v="talk">🎧 Hội thoại</button><button data-v="more">📚 Kho từ</button></nav>
+<header><b>Pax HSK</b><small id="stat"></small><select id="lesson" aria-label="Chọn bài học"></select><div id="tg"></div></header><main id="v"></main>
+<nav><button data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 012 2v13a2 2 0 00-2-2H4V5zM20 5h-6a2 2 0 00-2 2v13a2 2 0 012-2h6V5z"/></svg>Bài học</button><button data-v="quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/></svg>Ôn tập</button><button data-v="talk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg>Hội thoại</button><button data-v="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Kho từ</button></nav>
 <script src="hanzi-writer.min.js"></script><script src="data.js"></script><script src="strokes.js"></script><script src="dialogs.js"></script><script src="app.js"></script>
 </body></html>
